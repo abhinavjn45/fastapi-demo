@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "name": "Laptop",
+        "price": 129
+    },
+    {
+        "id": 2,
+        "name": "Mouse",
+        "price": 25
+    },
+    {
+        "id": 3,
+        "name": "keyboard",
+        "price": 40
+    },
+    {
+        "id": 0,
+        "name": "Bhavya",
+        "price": 2
+    },
+    {
+        "id": 0,
+        "name": "Bhavya",
+        "price": 2
+    },
+    {
+        "id": 22,
+        "name": "Jamis",
+        "price": 8
+    }
+]
